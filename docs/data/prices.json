@@ -1,45 +1,45 @@
 {
-  "updated": "2026-12-25T12:09:19.280Z",
-  "asOf": "2026-12-24",
+  "updated": "2026-12-28T14:11:15.319Z",
+  "asOf": "2026-12-28",
   "source": "Yahoo Finance",
   "currency": "USD",
-  "usdPerGbp": 1.2792,
-  "fxAsOf": "2026-12-25",
+  "usdPerGbp": 1.2779,
+  "fxAsOf": "2026-12-28",
   "fxSource": "Yahoo Finance",
   "commodities": {
     "GOLD": {
       "name": "Gold",
-      "price": 3646.7,
+      "price": 3606.8999,
       "unit": "oz",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "source": "Yahoo Finance"
     },
     "SILVER": {
       "name": "Silver",
-      "price": 42.424,
+      "price": 41.98,
       "unit": "oz",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "source": "Yahoo Finance"
     },
     "BRENT": {
       "name": "Brent Crude",
-      "price": 90.8,
+      "price": 88.57,
       "unit": "bbl",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "source": "Yahoo Finance"
     },
     "NATGAS": {
       "name": "Natural Gas",
-      "price": 3.444,
+      "price": 2.862,
       "unit": "MMBtu",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "source": "Yahoo Finance"
     },
     "COPPER": {
       "name": "Copper",
-      "price": 5.455,
+      "price": 5.463,
       "unit": "lb",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-28",
       "source": "Yahoo Finance"
     }
   }
